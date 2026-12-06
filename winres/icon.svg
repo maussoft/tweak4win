@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!--
+    The tweak4win icon: a speedometer, in the dark blue of the other icons
+    of the series, with an orange needle at full speed. No backdrop, on a 16
+    unit grid, so that it stays readable at 16 px. Rendered to PNG by
+    tools/genicon.
+  -->
+  <!-- the dial -->
+  <path d="M38 185 A96 96 0 1 1 218 185" fill="none" stroke="#0B4F9E" stroke-width="40"/>
+  <!-- the fast end of the dial -->
+  <path d="M200 88 A96 96 0 0 1 218 185" fill="none" stroke="#8AD4FB" stroke-width="40"/>
+  <!-- the needle and its hub -->
+  <line x1="128" y1="160" x2="192" y2="96" stroke="#F29A0C" stroke-width="28" stroke-linecap="round"/>
+  <circle cx="128" cy="160" r="32" fill="#F29A0C"/>
+</svg>
