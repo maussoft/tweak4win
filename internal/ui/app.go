@@ -9,6 +9,7 @@ package ui
 import (
 	"context"
 	"fmt"
+	"log/slog"
 	"os/exec"
 	"path/filepath"
 	"strings"
@@ -514,6 +515,7 @@ func (a *App) next() {
 				a.note = "A restore point was made."
 				if err != nil {
 					a.note = "No restore point was made."
+					slog.Error("restore point", "err", err)
 					ui.MsgError(a.wnd, appName, "No restore point was made",
 						err.Error()+"\n\nIs System Protection on for the drive of Windows? "+
 							"See Control Panel, System, System protection.")

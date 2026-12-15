@@ -138,6 +138,12 @@ release until enough people have downloaded it ("More info", "Run anyway").
 
 It runs on 64-bit Windows 10 and 11.
 
+## Data
+
+tweak4win keeps no log. When you record a problem in bugs4win, tweak4win sends to
+it what you do and what it does, with pictures of its windows, until you stop the
+recording. What you type in password boxes is left out.
+
 ## Build (on Linux)
 
 Install the tools once:
