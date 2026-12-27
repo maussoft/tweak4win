@@ -162,6 +162,9 @@ the settings of Windows 11 show as not available. Wine has no groups in its
 lists, so there the category is in front of each title.
 `TWEAK4WIN_THEME=dark ./run.sh --demo` shows the dark colours.
 
+`./screenshot.sh` makes the picture in this readme, with `--demo`
+in Wine and the title bar of Windows 11 drawn around it.
+
 `go test ./...` checks the list of settings: unique IDs, presets that name
 settings of their own tab, values that differ between applied and not
 applied, and how the state of a setting is read from its values.
